@@ -1,5 +1,7 @@
 # Facial Expression Recognition
 
+**Personal study** · You may run and adapt my original work privately for learning. [Licence and third-party limits](LICENSE)
+
 A seven-class PyTorch image classifier built around a duplicate-safe validation split, controlled ResNet-18 experiments, and a probability ensemble with horizontal-flip test-time augmentation.
 
 The finished V2 experiment achieved **67.86% accuracy** and **0.6440 Macro F1** on a locked validation set of 5,741 images. These are saved validation results; hidden-test performance is unknown. The public repository contains source, experiment configurations, aggregate analysis, and prediction evidence. Dataset images and large model checkpoints remain external.
